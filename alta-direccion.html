@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alta Dirección | Power BI · Andrés Acosta Sánchez</title>
+<meta name="description" content="Muestra qué sucursales se han auditado, cómo cambia el riesgo por periodo y en qué estados conviene profundizar.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="modelado.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
+</head>
+<body class="case ocean">
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
+  <nav aria-label="Principal"><a href="index.html#portfolio">Portafolio</a><a href="index.html#contact-section">Contacto</a></nav>
+</div></header>
+<main>
+  <section class="cover">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Tablero de Power BI</p>
+        <h1>Alta Dirección</h1>
+        <p class="cover-question">¿Dónde se concentra el riesgo y qué parte de la red se ha auditado?</p>
+        <div class="actions">
+          <a class="button" href="#vistas">Explorar las vistas ↓</a>
+          <a class="link" href="#analisis">Niveles de análisis ↓</a>
+        </div>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity=".04"/></linearGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="currentColor" opacity=".35"/></pattern></defs><rect width="480" height="280" fill="url(#dots)"/><rect x="49" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="97" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="145" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="193" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="241" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="289" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="337" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="385" y="21" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="49" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="97" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="145" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="193" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="241" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="289" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="337" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="385" y="69" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="49" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.5"/><rect x="97" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="145" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="193" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="241" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.85"/><rect x="289" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="337" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.5"/><rect x="385" y="117" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="49" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="97" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="145" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="193" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="241" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="289" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="337" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="385" y="165" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="49" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.85"/><rect x="97" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="145" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.15"/><rect x="193" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.24"/><rect x="241" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.5"/><rect x="289" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.7"/><rect x="337" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.85"/><rect x="385" y="213" width="41" height="41" rx="7" fill="currentColor" opacity="0.95"/><rect x="287" y="67" width="45" height="45" rx="9" stroke="white" stroke-width="2.5"/></svg>
+    </div>
+  </section>
+  <section class="wrap overview">
+    <div><h2>Mi trabajo</h2><p>Reuní en Power BI los resultados de auditoría, el plan de visitas y el directorio de sucursales. Dirección puede revisar cómo cambia el riesgo entre periodos, comparar estados e identificar las sucursales que requieren seguimiento.</p></div>
+    <div><h2>Indicadores</h2><ul><li>Riesgo por periodo y clasificación</li><li>Sucursales críticas</li><li>Cobertura territorial</li></ul></div>
+  </section>
+  <section id="vistas" class="soft">
+    <div class="wrap">
+      <h2>Vistas del tablero</h2>
+    <article class="report" id="vista-1">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar panorama de riesgos">
+        <img src="tableros/direccion.svg" width="1000" height="580" alt="Una matriz que cruza estados y áreas de riesgo. En el ejemplo, el valor más alto corresponde a inventario en el estado A, con 28 %.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">01 · Panorama de riesgos</p>
+        <h3>¿Qué área requiere atención en cada estado?</h3>
+        <p class="shows">Una matriz que cruza estados y áreas de riesgo. En el ejemplo, el valor más alto corresponde a inventario en el estado A, con 28 %.</p>
+        <p class="use">Da a Dirección un punto de partida para pedir un análisis específico a los responsables de cada área.</p>
+      </div>
+    </article>
+    <article class="report" id="vista-2">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar cobertura por estado">
+        <img src="tableros/direccion-cobertura.svg" width="1000" height="580" alt="Se auditaron 160 de las 250 sucursales del directorio. En el estado A se revisó el 80 % y en los estados B y C, el 50 %.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">02 · Cobertura por estado</p>
+        <h3>¿Qué parte del directorio se auditó?</h3>
+        <p class="shows">Se auditaron 160 de las 250 sucursales del directorio. En el estado A se revisó el 80 % y en los estados B y C, el 50 %.</p>
+        <p class="use">Antes de comparar el riesgo entre estados, reviso qué proporción de sus sucursales está representada.</p>
+      </div>
+    </article>
+
+      <article class="report" id="vista-3">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar histórico nacional">
+        <img src="tableros/historico.svg" width="1000" height="580" alt="La evolución del indicador en seis periodos comparables. En el ejemplo baja del 24 % al 14 %, con un repunte en el tercer periodo.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">03 · Evolución del riesgo</p>
+        <h3>¿Cómo ha cambiado el riesgo a lo largo del tiempo?</h3>
+        <p class="shows">La evolución del indicador en seis periodos comparables. En el ejemplo baja del 24 % al 14 %, con un repunte en el tercer periodo.</p>
+        <p class="use">La caída entre el primer y el último periodo es de 10 puntos porcentuales. El repunte de P3 indica dónde conviene revisar el detalle.</p>
+      </div>
+    </article>
+      <aside class="reading"><h3>¿Por qué el avance es del 80 % y la cobertura del 64 %?</h3><p>El plan contemplaba 200 visitas y se realizaron 160, cada una en una sucursal distinta. Coordinación mide esas 160 visitas contra la meta de 200. Dirección compara las 160 sucursales auditadas con las 250 del directorio. La diferencia está en la pregunta que responde cada indicador.</p></aside>
+    </div>
+  </section>
+  <section class="modelo wrap" id="analisis" aria-labelledby="modelTitle">
+    <h2 id="modelTitle">Niveles de análisis</h2>
+    <p class="intro-model">Desde la evolución del riesgo hasta la pregunta que originó un hallazgo, cada nivel permite explorar una decisión distinta.</p>
+    <div class="model-panel ocean" id="panel-alta-direccion">
+      <div class="model-body">
+        <div class="sources" role="group" aria-label="Elegir un nivel de análisis">
+          <button type="button" class="model-node" aria-controls="alta-direccion-dato-0" aria-pressed="true">Año y periodo</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-1" aria-pressed="false">Geografía</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-2" aria-pressed="false">Gerencia</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-3" aria-pressed="false">Planeación</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-4" aria-pressed="false">Auditoría</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-5" aria-pressed="false">Eje</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-6" aria-pressed="false">Clasificación de riesgo</button>
+<button type="button" class="model-node" aria-controls="alta-direccion-dato-7" aria-pressed="false">Reactivo</button>
+        </div>
+        <div class="model-copy" aria-live="polite" aria-atomic="true">
+          <div class="model-answer" id="alta-direccion-dato-0">
+          <p class="model-type">Evolución del riesgo</p>
+          <h3>¿El riesgo bajó de forma sostenida?</h3>
+          <p>Selecciono un año y comparo periodos con los mismos criterios de evaluación. Reviso los cortes intermedios para detectar cambios que el resultado final podría ocultar.</p>
+          <div class="sample"><small>Ejemplo</small><b>Del 24 % al 14 % en seis periodos</b><span>El riesgo bajó 10 puntos porcentuales entre P1 y P6. En P3 subió del 21 % al 22 %, así que conviene revisar qué cambió en ese corte.</span></div>
+          <button type="button" data-vista="3" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="alta-direccion-dato-1" hidden>
+          <p class="model-type">Zona, estado y sucursal</p>
+          <h3>¿Qué tan representativo es el resultado de cada estado?</h3>
+          <p>Comparo las sucursales auditadas con las del directorio del mismo periodo. Cuento cada sucursal una sola vez, aunque haya recibido varias visitas.</p>
+          <div class="sample"><small>Ejemplo</small><b>Estado A · 80 % de cobertura</b><span>Se revisaron 80 de 100 sucursales en A y 40 de 80 en B. Antes de comparar sus riesgos, considero que en B falta revisar la mitad del directorio.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="alta-direccion-dato-2" hidden>
+          <p class="model-type">Sucursales a cargo</p>
+          <h3>¿Dónde conviene dar seguimiento con cada gerente?</h3>
+          <p>Agrupo las sucursales por la gerencia responsable en el periodo. Comparo la proporción de sucursales críticas y reviso si las carteras tienen una cobertura similar.</p>
+          <div class="sample"><small>Ejemplo</small><b>Dos carteras con 3 sucursales críticas</b><span>En una cartera se auditaron 10 sucursales y en otra 30. Los mismos tres casos representan el 30 % y el 10 % de las sucursales revisadas, respectivamente.</span></div>
+          
+        </div>
+<div class="model-answer" id="alta-direccion-dato-3" hidden>
+          <p class="model-type">Cumplimiento y cobertura</p>
+          <h3>¿Cuánto del plan se cumplió y qué parte de la red se revisó?</h3>
+          <p>Para medir el avance, comparo las visitas realizadas del plan con las programadas. Para medir la cobertura, comparo las sucursales distintas auditadas con el directorio.</p>
+          <div class="sample"><small>Ejemplo</small><b>80 % del plan · 64 % de cobertura</b><span>Se realizaron 160 de 200 visitas programadas. Como cada visita fue a una sucursal distinta, se cubrieron 160 de las 250 sucursales del directorio.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="alta-direccion-dato-4" hidden>
+          <p class="model-type">Resultado por visita</p>
+          <h3>¿Qué cambió en la última visita a una sucursal?</h3>
+          <p>Comparo la auditoría actual con la anterior de la misma sucursal cuando las evaluaciones son equivalentes. Después reviso qué áreas explican la diferencia.</p>
+          <div class="sample"><small>Ejemplo</small><b>Una sucursal · Dos visitas comparables</b><span>Si el riesgo pasó del 18 % al 12 %, disminuyó 6 puntos porcentuales. Las dos auditorías cuentan como visitas distintas a la misma sucursal.</span></div>
+          
+        </div>
+<div class="model-answer" id="alta-direccion-dato-5" hidden>
+          <p class="model-type">Área evaluada</p>
+          <h3>¿Qué área concentra el mayor riesgo en un estado?</h3>
+          <p>Comparo los ejes evaluados dentro del mismo estado y periodo. Luego reviso el eje con mayor riesgo en otros estados para saber si el patrón se repite.</p>
+          <div class="sample"><small>Ejemplo</small><b>Estado A · Inventario, 28 %</b><span>En A, inventario supera a efectivo (16 %) y operación (12 %). En el estado C, inventario registra 14 %, una diferencia de 14 puntos porcentuales.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="alta-direccion-dato-6" hidden>
+          <p class="model-type">Controles dentro de un eje</p>
+          <h3>¿Qué control conviene revisar primero?</h3>
+          <p>Dentro del mismo eje comparo las clasificaciones de riesgo (CR) según la frecuencia de resultados desfavorables. Para cada clasificación cuento solo las evaluaciones aplicables.</p>
+          <div class="sample"><small>Ejemplo</small><b>Control A · 6 de 20 evaluaciones</b><span>Si el control A tuvo 6 resultados desfavorables de 20 y el B tuvo 2 de 20, sus frecuencias fueron 30 % y 10 %. Estas cifras orientan la revisión del control.</span></div>
+          
+        </div>
+<div class="model-answer" id="alta-direccion-dato-7" hidden>
+          <p class="model-type">Pregunta evaluada</p>
+          <h3>¿Qué verificación explica el hallazgo?</h3>
+          <p>Reviso las respuestas de una misma clasificación para identificar la pregunta en la que se presentó el hallazgo. Mantengo separado el conteo de visitas del de respuestas.</p>
+          <div class="sample"><small>Ejemplo</small><b>1 visita · 3 preguntas evaluadas</b><span>Dos respuestas con hallazgo en la misma auditoría indican dos verificaciones que requieren atención. La sucursal recibió una sola visita.</span></div>
+          
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap switch">
+    <a href="index.html#proyecto-alta-direccion">← Volver al portafolio</a>
+    <a href="avance-del-plan.html"><span>Siguiente tablero</span>Avance del plan →</a>
+  </div>
+</main>
+<footer><div class="wrap bottom"><p>© <span id="year"></span> Andrés Acosta Sánchez</p><a href="index.html#contact-section">Contacto</a></div></footer>
+<dialog id="gallery" aria-labelledby="gTitle">
+  <div class="dialogTop"><h3 id="gTitle"></h3><button id="close" class="icon" aria-label="Cerrar galería" autofocus>×</button></div>
+  <button class="shot" id="full" aria-label="Ampliar imagen"><img id="view" alt=""></button>
+  <div class="pager"><button id="prev">← Anterior</button><span id="count" aria-live="polite"></span><button id="next">Siguiente →</button></div>
+  <div class="caption" aria-live="polite"><h4 id="question"></h4>
+    <p><b>Qué muestra</b> · <span id="shows"></span></p>
+    <p><b>Para qué sirve</b> · <span id="use"></span></p>
+    <p><button id="zoom" class="zoom">Ampliar imagen</button></p>
+  </div>
+</dialog>
+<script src="tablero.js"></script>
+<script src="modelado.js"></script>
+</body></html>

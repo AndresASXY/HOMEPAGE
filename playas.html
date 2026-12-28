@@ -143,17 +143,36 @@
       .hero-playas h1 { font-size:2rem; }
       .hero-playas p { font-size:1rem; }
     }
-  </style>
+    header{color:#101f33;border-bottom:1px solid #dbe3ed;background:#fff;font-size:.95rem}
+    .logo{font-size:1.13rem;font-weight:700;letter-spacing:-.04em}
+    @media(max-width:600px){header{padding:1rem 4%;font-size:.85rem}.logo{font-size:1rem}nav ul{gap:12px}}
+    .hero-hobbies{padding:5rem 5%}.hero-hobbies h1{font-size:clamp(2rem,6vw,3rem)}
+    .hero-playas{height:auto;min-height:58vh;padding:4rem 0}.hero-playas h1{line-height:1.15;letter-spacing:-.035em}
+    #categories{max-width:1170px;margin:auto}#data-view iframe{height:auto;aspect-ratio:1.6}
+    @media(max-width:768px){.hobby-section,#categories,#data-view{padding:2rem 5%}#media-wrapper{max-width:88vw}.hobby-media{max-width:100%}}
+
+header{background:rgba(255,255,255,.98);transition:background .3s,box-shadow .3s,border-color .3s}
+header.scrolled{border-color:rgba(157,176,198,.32);box-shadow:0 3px 18px rgba(8,32,71,.07)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  header.scrolled{background:rgba(249,252,255,.76);-webkit-backdrop-filter:saturate(165%) blur(19px);backdrop-filter:saturate(165%) blur(19px)}
+}
+header .brand,header .logo{color:#0b213e;display:inline-flex;gap:9px;align-items:center;font-weight:800;letter-spacing:.045em;font-size:1.08rem;text-decoration:none}
+header a svg{flex-shrink:0}
+@media(max-width:500px){header .brand,header .logo{font-size:.94rem;gap:6px}header a svg{width:28px;height:28px}}
+@media(max-width:365px){header .logo{font-size:.81rem}header .logo svg{width:22px}header nav ul{gap:8px}}
+#data-view p{text-align:justify;text-align-last:start;hyphens:auto;-webkit-hyphens:auto}
+</style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
 </head>
 <body>
 
   <!-- HEADER -->
   <header>
-    <div class="logo">MiMarca</div>
+    <a class="logo" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
     <nav>
       <ul>
         <li><a href="index.html#portfolio">Portafolio</a></li>
-        <li><a href="index.html#contact">Contacto</a></li>
+        <li><a href="index.html#contact-section">Contacto</a></li>
       </ul>
     </nav>
   </header>
@@ -161,16 +180,17 @@
   <!-- HERO -->
   <section class="hero-playas">
     <div class="content">
+      <p>Proyecto personal · En desarrollo</p>
       <h1>Índice de Sostenibilidad y Experiencia del Visitante en Playas Mexicanas</h1>
       <p>Comparativa de 16 playas según indicadores ambientales, de experiencia del visitante y económicos.</p>
-      <a href="index.html#portfolio" class="btn">Volver al Portafolio</a>
+      <a href="index.html#portfolio" class="btn">Volver al portafolio</a>
     </div>
   </section>
 
   <!-- CATEGORÍAS -->
   <section id="categories">
     <div class="cat-card">
-      <h2>🌿 Ambiental</h2>
+      <h2>Medio ambiente</h2>
       <ul>
         <li>Calidad del agua</li>
         <li>Limpieza</li>
@@ -178,7 +198,7 @@
       </ul>
     </div>
     <div class="cat-card">
-      <h2>👣 Experiencia</h2>
+      <h2>Experiencia del visitante</h2>
       <ul>
         <li>Puntuación promedio</li>
         <li>Quejas comunes</li>
@@ -187,7 +207,7 @@
       </ul>
     </div>
     <div class="cat-card">
-      <h2>💰 Económico/comercial</h2>
+      <h2>Economía local</h2>
       <ul>
         <li>Gasto promedio</li>
         <li>Precios</li>
@@ -198,9 +218,11 @@
 
     <!-- VISOR DE DATOS -->
   <section id="data-view">
-    <h2>Visor Interactivo del Índice</h2>
+    <h2>Avance del proyecto</h2>
+    <p style="max-width:740px;margin:0 auto 1.2rem">Para construir el índice, recopilé datos de COFEPRIS, reseñas de Google Maps e indicadores económicos de observatorios especializados. Estoy integrando estas fuentes en Power BI para comparar las 16 playas.</p>
+    <a style="color:#215dc4;text-decoration:underline" target="_blank" rel="noopener" href="https://app.powerbi.com/view?r=eyJrIjoiNGRlNWMyMDItM2VmNy00MDU2LWFjNGMtMzFmZWJhZDNlNTgwIiwidCI6IjFkODhkZTI5LTJiZmEtNDljYi04YWJmLWQzZjYyMTA0NTg1OCJ9&amp;pageName=c38240e6c2cb62840300">Abrir el informe en Power BI ↗</a>
     <div class="iframe-container" style="display:flex; justify-content:center; margin-top:1.5rem;">
-      <iframe
+      <iframe loading="lazy"
         title="Índice de Sostenibilidad y Experiencia"
         width="600"
         height="373.5"
@@ -214,8 +236,16 @@
  
   <!-- FOOTER -->
   <footer>
-    <p>© 2025 MiMarca. Todos los derechos reservados.</p>
+    <p>© <span id="year"></span> Andrés Acosta Sánchez. Todos los derechos reservados.</p>
   </footer>
 
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+const topBar=document.querySelector('header');
+function glassOnScroll(){topBar.classList.toggle('scrolled',window.scrollY>8)}
+window.addEventListener('scroll',glassOnScroll,{passive:true});
+window.addEventListener('pageshow',glassOnScroll);
+glassOnScroll();
+</script>
 </body>
 </html>
