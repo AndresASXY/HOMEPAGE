@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Avance del plan | Power BI · Andrés Acosta Sánchez</title>
+<meta name="description" content="Seguimiento de visitas realizadas, avance y pendientes por zona para Coordinación.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="modelado.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
+</head>
+<body class="case teal">
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
+  <nav aria-label="Principal"><a href="index.html#portfolio">Portafolio</a><a href="index.html#contact-section">Contacto</a></nav>
+</div></header>
+<main>
+  <section class="cover">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Tablero de Power BI</p>
+        <h1>Avance del plan</h1>
+        <p class="cover-question">¿Qué falta para cumplir el plan del periodo?</p>
+        <div class="actions">
+          <a class="button" href="#vistas">Explorar las vistas ↓</a>
+          <a class="link" href="#analisis">Niveles de análisis ↓</a>
+        </div>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity=".04"/></linearGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="currentColor" opacity=".35"/></pattern></defs><rect width="480" height="280" fill="url(#dots)"/><g transform="rotate(-90 232 140)" stroke-width="15"><circle cx="232" cy="140" r="108" stroke="currentColor" opacity=".14"/><circle cx="232" cy="140" r="108" stroke="currentColor" stroke-linecap="round" stroke-dasharray="549.6530506720702 900"/></g><g transform="rotate(-90 232 140)" stroke-width="15"><circle cx="232" cy="140" r="81" stroke="currentColor" opacity=".14"/><circle cx="232" cy="140" r="81" stroke="#eaffff" stroke-linecap="round" stroke-dasharray="351.167226818267 900"/></g><g transform="rotate(-90 232 140)" stroke-width="15"><circle cx="232" cy="140" r="54" stroke="currentColor" opacity=".14"/><circle cx="232" cy="140" r="54" stroke="#4bdbc9" stroke-linecap="round" stroke-dasharray="159.46724309621789 900"/></g><rect x="36" y="111" width="50" height="5" rx="2" fill="currentColor" opacity=".6"/><rect x="40" y="127" width="31" height="5" rx="2" fill="currentColor" opacity=".6"/><rect x="363" y="172" width="60" height="5" rx="2" fill="currentColor" opacity=".6"/><rect x="363" y="188" width="30" height="5" rx="2" fill="currentColor" opacity=".6"/></svg>
+    </div>
+  </section>
+  <section class="wrap overview">
+    <div><h2>Mi trabajo</h2><p>Diseñé una vista para que cada coordinación revise el avance por zona y decida dónde redistribuir las visitas antes del cierre.</p></div>
+    <div><h2>Indicadores</h2><ul><li>Visitas programadas y realizadas</li><li>Porcentaje de avance</li><li>Pendientes por zona</li></ul></div>
+  </section>
+  <section id="vistas" class="soft">
+    <div class="wrap">
+      <h2>Vistas del tablero</h2>
+    <article class="report" id="vista-1">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar cumplimiento del periodo">
+        <img src="tableros/avance.svg" width="1000" height="580" alt="Las visitas realizadas frente a las planeadas. En el ejemplo se completaron 160 de 200, un avance del 80 %.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">01 · Cumplimiento del periodo</p>
+        <h3>¿Qué porcentaje del plan se ha cumplido?</h3>
+        <p class="shows">Las visitas realizadas frente a las planeadas. En el ejemplo se completaron 160 de 200, un avance del 80 %.</p>
+        <p class="use">Sirve para comunicar el avance a Dirección y detectar las zonas que necesitan apoyo antes del cierre.</p>
+      </div>
+    </article>
+    <article class="report" id="vista-2">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar carga pendiente por zona">
+        <img src="tableros/avance-zonas.svg" width="1000" height="580" alt="Las visitas por realizar en cada zona. De las 40 pendientes del ejemplo, 18 corresponden a la zona D.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">02 · Carga pendiente por zona</p>
+        <h3>¿Dónde quedan más visitas pendientes?</h3>
+        <p class="shows">Las visitas por realizar en cada zona. De las 40 pendientes del ejemplo, 18 corresponden a la zona D.</p>
+        <p class="use">Ayuda a la coordinación a revisar el calendario y decidir si conviene redistribuir las visitas.</p>
+      </div>
+    </article>
+
+      <aside class="reading"><h3>Cómo interpreto los resultados</h3><p>El porcentaje indica qué tan cerca está cada zona de su meta. El número de visitas pendientes permite estimar el trabajo que falta y revisar si el calendario es viable.</p></aside>
+    </div>
+  </section>
+  <section class="modelo wrap" id="analisis" aria-labelledby="modelTitle">
+    <h2 id="modelTitle">Niveles de análisis</h2>
+    <p class="intro-model">Coordinación puede revisar el avance al corte, localizar las visitas pendientes y decidir dónde hace falta apoyo.</p>
+    <div class="model-panel teal" id="panel-avance-del-plan">
+      <div class="model-body">
+        <div class="sources" role="group" aria-label="Elegir un nivel de análisis">
+          <button type="button" class="model-node" aria-controls="avance-del-plan-dato-0" aria-pressed="true">Periodo</button>
+<button type="button" class="model-node" aria-controls="avance-del-plan-dato-1" aria-pressed="false">Plan</button>
+<button type="button" class="model-node" aria-controls="avance-del-plan-dato-2" aria-pressed="false">Ejecución</button>
+<button type="button" class="model-node" aria-controls="avance-del-plan-dato-3" aria-pressed="false">Zona</button>
+<button type="button" class="model-node" aria-controls="avance-del-plan-dato-4" aria-pressed="false">Supervisión</button>
+<button type="button" class="model-node" aria-controls="avance-del-plan-dato-5" aria-pressed="false">Sucursal</button>
+        </div>
+        <div class="model-copy" aria-live="polite" aria-atomic="true">
+          <div class="model-answer" id="avance-del-plan-dato-0">
+          <p class="model-type">Fecha de corte</p>
+          <h3>¿Cuánto avanzó el equipo desde el corte anterior?</h3>
+          <p>Comparo dos cortes del mismo periodo con la misma meta de visitas. Así puedo separar el trabajo realizado durante el intervalo del avance acumulado.</p>
+          <div class="sample"><small>Ejemplo</small><b>Del 70 % al 80 % del plan</b><span>Con una meta de 200 visitas, el equipo pasó de 140 a 160 realizadas. Sumó 20 visitas y avanzó 10 puntos porcentuales.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="avance-del-plan-dato-1" hidden>
+          <p class="model-type">Meta del periodo</p>
+          <h3>¿Qué parte de la meta se cumplió?</h3>
+          <p>Divido las visitas programadas que ya se realizaron entre el total de visitas comprometidas para el periodo.</p>
+          <div class="sample"><small>Ejemplo</small><b>160 de 200 visitas · 80 %</b><span>Queda por realizar el 20 % del plan. Para saber si el equipo llegará a la meta, reviso los días de trabajo que faltan.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="avance-del-plan-dato-2" hidden>
+          <p class="model-type">Trabajo pendiente</p>
+          <h3>¿Cuántas visitas requiere cada día de trabajo?</h3>
+          <p>Calculo cuántas visitas del plan faltan y las distribuyo entre los días disponibles. Es una referencia para revisar el calendario.</p>
+          <div class="sample"><small>Ejemplo</small><b>40 visitas en 5 días · 8 por día</b><span>Si quedan cinco días de trabajo, el equipo necesita completar en promedio ocho visitas diarias para cerrar el periodo.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="avance-del-plan-dato-3" hidden>
+          <p class="model-type">Distribución de pendientes</p>
+          <h3>¿Dónde se necesita más apoyo?</h3>
+          <p>Comparo el avance de cada zona con su participación en el total de visitas pendientes. Esto permite decidir dónde tendría mayor efecto redistribuir el trabajo.</p>
+          <div class="sample"><small>Ejemplo</small><b>Zona D · 18 de 40 pendientes</b><span>La zona D concentra el 45 % de los pendientes del plan. Completó 32 de sus 50 visitas, por lo que su avance es del 64 %.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="avance-del-plan-dato-4" hidden>
+          <p class="model-type">Carga por equipo</p>
+          <h3>¿Cómo se reparte el trabajo dentro de una zona?</h3>
+          <p>Para revisar la carga con cada supervisor, comparo las visitas que faltan por equipo y los días disponibles antes del cierre.</p>
+          <div class="sample"><small>Ejemplo</small><b>Zona D · 12 y 6 visitas pendientes</b><span>Si dos equipos tienen el mismo tiempo disponible, el primero necesita cubrir el doble de visitas. Conviene revisar sus rutas antes de reasignar trabajo.</span></div>
+          
+        </div>
+<div class="model-answer" id="avance-del-plan-dato-5" hidden>
+          <p class="model-type">Visita programada</p>
+          <h3>¿Qué sucursales siguen pendientes?</h3>
+          <p>Contrasto la lista de sucursales programadas con las visitas realizadas del mismo periodo. Reviso las coincidencias antes de descontar una visita del plan.</p>
+          <div class="sample"><small>Ejemplo</small><b>3 sucursales programadas · 1 pendiente</b><span>Si estaban programadas A, B y C, y se visitaron A, B y D, la visita a C sigue pendiente. La visita adicional a D se revisa por separado.</span></div>
+          
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap switch">
+    <a href="index.html#proyecto-avance-del-plan">← Volver al portafolio</a>
+    <a href="fraudes.html"><span>Siguiente tablero</span>Fraudes →</a>
+  </div>
+</main>
+<footer><div class="wrap bottom"><p>© <span id="year"></span> Andrés Acosta Sánchez</p><a href="index.html#contact-section">Contacto</a></div></footer>
+<dialog id="gallery" aria-labelledby="gTitle">
+  <div class="dialogTop"><h3 id="gTitle"></h3><button id="close" class="icon" aria-label="Cerrar galería" autofocus>×</button></div>
+  <button class="shot" id="full" aria-label="Ampliar imagen"><img id="view" alt=""></button>
+  <div class="pager"><button id="prev">← Anterior</button><span id="count" aria-live="polite"></span><button id="next">Siguiente →</button></div>
+  <div class="caption" aria-live="polite"><h4 id="question"></h4>
+    <p><b>Qué muestra</b> · <span id="shows"></span></p>
+    <p><b>Para qué sirve</b> · <span id="use"></span></p>
+    <p><button id="zoom" class="zoom">Ampliar imagen</button></p>
+  </div>
+</dialog>
+<script src="tablero.js"></script>
+<script src="modelado.js"></script>
+</body></html>

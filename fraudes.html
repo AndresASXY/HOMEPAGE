@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraudes | Power BI · Andrés Acosta Sánchez</title>
+<meta name="description" content="Compara la frecuencia de los registros y el monto afectado por periodo, zona y tipo de fraude.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="modelado.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
+</head>
+<body class="case azure">
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
+  <nav aria-label="Principal"><a href="index.html#portfolio">Portafolio</a><a href="index.html#contact-section">Contacto</a></nav>
+</div></header>
+<main>
+  <section class="cover">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Tablero de Power BI</p>
+        <h1>Fraudes</h1>
+        <p class="cover-question">¿Dónde se concentran los registros y cuánto suman los montos afectados?</p>
+        <div class="actions">
+          <a class="button" href="#vistas">Explorar las vistas ↓</a>
+          <a class="link" href="#analisis">Niveles de análisis ↓</a>
+        </div>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity=".04"/></linearGradient><pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="1.2" fill="currentColor" opacity=".35"/></pattern></defs><rect width="480" height="280" fill="url(#dots)"/><rect x="32" y="190" width="22" height="54" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="68" y="129" width="22" height="115" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="104" y="156" width="22" height="88" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="140" y="94" width="22" height="150" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="176" y="148" width="22" height="96" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="212" y="112" width="22" height="132" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="248" y="62" width="22" height="182" rx="5" fill="url(#fade)" opacity="1"/><rect x="284" y="134" width="22" height="110" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="320" y="172" width="22" height="72" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="356" y="80" width="22" height="164" rx="5" fill="url(#fade)" opacity="0.52"/><rect x="392" y="38" width="22" height="206" rx="5" fill="url(#fade)" opacity="1"/><rect x="428" y="112" width="22" height="132" rx="5" fill="url(#fade)" opacity="0.52"/><path stroke="#eaf5ff" stroke-width="3" d="M43 162 115 111 187 138 259 83 331 139 403 51 449 78"/><circle cx="43" cy="162" r="5" fill="white"/><circle cx="115" cy="111" r="5" fill="white"/><circle cx="187" cy="138" r="5" fill="white"/><circle cx="259" cy="83" r="5" fill="white"/><circle cx="331" cy="139" r="5" fill="white"/><circle cx="403" cy="51" r="5" fill="white"/><circle cx="449" cy="78" r="5" fill="white"/></svg>
+    </div>
+  </section>
+  <section class="wrap overview">
+    <div><h2>Mi trabajo</h2><p>Preparé los registros en Power Query y diseñé vistas por periodo, zona y gerente. El tablero permite comparar la frecuencia y el monto afectado, y revisar cómo se detectaron los casos.</p></div>
+    <div><h2>Indicadores</h2><ul><li>Registros por mes y zona</li><li>Monto afectado</li><li>Tipos de fraude y medios de detección</li></ul></div>
+  </section>
+  <section id="vistas" class="soft">
+    <div class="wrap">
+      <h2>Vistas del tablero</h2>
+    <article class="report" id="vista-1">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar evolución mensual">
+        <img src="tableros/fraudes.svg" width="1000" height="580" alt="El total mensual y el promedio del semestre. En el ejemplo, abril registra 11 casos frente a un promedio de 8.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">01 · Evolución mensual</p>
+        <h3>¿En qué meses se registraron más casos?</h3>
+        <p class="shows">El total mensual y el promedio del semestre. En el ejemplo, abril registra 11 casos frente a un promedio de 8.</p>
+        <p class="use">Permite señalar los meses que conviene revisar y preparar el informe para Dirección.</p>
+      </div>
+    </article>
+    <article class="report" id="vista-2">
+      <button class="picture" aria-haspopup="dialog" aria-label="Ampliar distribución territorial">
+        <img src="tableros/fraudes-zonas.svg" width="1000" height="580" alt="La distribución de los 48 casos del ejemplo. La zona A reúne 18.">
+        <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+      </button>
+      <div>
+        <p class="project-label">02 · Distribución territorial</p>
+        <h3>¿Dónde se concentran los registros?</h3>
+        <p class="shows">La distribución de los 48 casos del ejemplo. La zona A reúne 18.</p>
+        <p class="use">Ayuda a priorizar el seguimiento. Para comparar el riesgo entre zonas también habría que considerar cuántas sucursales tiene cada una.</p>
+      </div>
+    </article>
+
+      <aside class="reading"><h3>Cómo interpreto los resultados</h3><p>Abril tuvo el mayor número de registros y la zona A acumuló más casos en el semestre. Para saber si el aumento de abril se concentró ahí, aplico el mismo filtro de fechas a las dos vistas y reviso también el monto afectado.</p></aside>
+    </div>
+  </section>
+  <section class="modelo wrap" id="analisis" aria-labelledby="modelTitle">
+    <h2 id="modelTitle">Niveles de análisis</h2>
+    <p class="intro-model">El periodo, la ubicación y el medio de detección ayudan a entender cuándo y dónde se registran los casos. El importe permite comparar su impacto.</p>
+    <div class="model-panel azure" id="panel-fraudes">
+      <div class="model-body">
+        <div class="sources" role="group" aria-label="Elegir un nivel de análisis">
+          <button type="button" class="model-node" aria-controls="fraudes-dato-0" aria-pressed="true">Mes y año</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-1" aria-pressed="false">División</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-2" aria-pressed="false">Estado</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-3" aria-pressed="false">Gerencia</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-4" aria-pressed="false">Sucursal</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-5" aria-pressed="false">Tipo de fraude</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-6" aria-pressed="false">Medio de detección</button>
+<button type="button" class="model-node" aria-controls="fraudes-dato-7" aria-pressed="false">Área de origen</button>
+        </div>
+        <div class="model-copy" aria-live="polite" aria-atomic="true">
+          <div class="model-answer" id="fraudes-dato-0">
+          <p class="model-type">Evolución de registros</p>
+          <h3>¿En qué mes aumentaron los registros?</h3>
+          <p>Comparo el número de registros de cada mes con el promedio del periodo. Después reviso si el cambio se concentró en una zona o en un tipo de fraude.</p>
+          <div class="sample"><small>Ejemplo</small><b>Abril · 11 registros</b><span>El semestre suma 48 registros, con un promedio mensual de 8. Abril quedó 3 por encima del promedio.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="fraudes-dato-1" hidden>
+          <p class="model-type">Distribución por zona</p>
+          <h3>¿Qué zona reúne más registros?</h3>
+          <p>Comparo la participación de cada zona en el total nacional del mismo periodo. Para evaluar la incidencia también necesitaría considerar el número de sucursales de cada zona.</p>
+          <div class="sample"><small>Ejemplo</small><b>Zona A · 18 de 48 registros</b><span>La zona A concentra el 37.5 % de los registros. Ese porcentaje describe su participación en el total, sin medir el riesgo de cada sucursal.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="fraudes-dato-2" hidden>
+          <p class="model-type">Impacto económico</p>
+          <h3>¿Cuánto suman los registros de cada estado?</h3>
+          <p>Agrupo los importes por estado y comparo el monto afectado con el número de registros para distinguir frecuencia e impacto económico.</p>
+          <div class="sample"><small>Ejemplo</small><b>2 registros · $15,000 MXN</b><span>Un registro de $12,000 y otro de $3,000 suman $15,000. El primero representa el 80 % del monto afectado en ese estado.</span></div>
+          
+        </div>
+<div class="model-answer" id="fraudes-dato-3" hidden>
+          <p class="model-type">Seguimiento de sucursales</p>
+          <h3>¿En qué sucursales conviene profundizar con la gerencia?</h3>
+          <p>Reviso la distribución de los registros entre las sucursales a cargo de una gerencia. La agrupación ayuda a coordinar el seguimiento sin atribuir responsabilidades individuales.</p>
+          <div class="sample"><small>Ejemplo</small><b>4 de 6 registros en una sucursal</b><span>Si cuatro registros se concentran en una misma sede, reviso sus fechas y tipos de fraude antes de extender el análisis al resto de la zona.</span></div>
+          
+        </div>
+<div class="model-answer" id="fraudes-dato-4" hidden>
+          <p class="model-type">Revisión de registros</p>
+          <h3>¿Los registros corresponden a eventos distintos?</h3>
+          <p>Consulto la fecha, el folio y el tipo de fraude de los registros de la sucursal. Antes de contar casos únicos, compruebo si se repite algún folio.</p>
+          <div class="sample"><small>Ejemplo</small><b>3 registros · 2 folios distintos</b><span>Si un folio aparece dos veces, reviso el motivo de la repetición antes de consolidar casos e importes.</span></div>
+          
+        </div>
+<div class="model-answer" id="fraudes-dato-5" hidden>
+          <p class="model-type">Frecuencia e importe</p>
+          <h3>¿El tipo más frecuente genera el mayor impacto?</h3>
+          <p>Comparo el número de registros y el monto acumulado de cada tipo de fraude en el mismo periodo.</p>
+          <div class="sample"><small>Ejemplo</small><b>Tipo A · 1 registro de $9,000 MXN</b><span>El tipo B reúne tres registros de $2,000 cada uno. Es más frecuente, pero el monto del tipo A supera al del tipo B en $3,000.</span></div>
+          
+        </div>
+<div class="model-answer" id="fraudes-dato-6" hidden>
+          <p class="model-type">Origen de la alerta</p>
+          <h3>¿Cómo se detectaron los casos?</h3>
+          <p>Agrupo los registros según el medio por el que se detectaron y reviso su participación en el total del periodo.</p>
+          <div class="sample"><small>Ejemplo</small><b>12 de 48 registros · 25 %</b><span>Una de cada cuatro detecciones llegó por el mismo medio. Para evaluar la eficacia de ese medio haría falta saber cuántas revisiones se hicieron por esa vía.</span></div>
+          
+        </div>
+<div class="model-answer" id="fraudes-dato-7" hidden>
+          <p class="model-type">Proceso involucrado</p>
+          <h3>¿En qué proceso se generaron los casos?</h3>
+          <p>Distingo el área donde se originó cada evento del medio que permitió detectarlo. Así puedo orientar la revisión hacia el proceso involucrado.</p>
+          <div class="sample"><small>Ejemplo</small><b>Una misma área · Dos medios de detección</b><span>Si una revisión interna identifica cinco casos y otro medio identifica tres en la misma área, el seguimiento del proceso reúne los ocho registros.</span></div>
+          
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap switch">
+    <a href="index.html#proyecto-fraudes">← Volver al portafolio</a>
+    <a href="ventas.html"><span>Siguiente tablero</span>Ventas y devoluciones →</a>
+  </div>
+</main>
+<footer><div class="wrap bottom"><p>© <span id="year"></span> Andrés Acosta Sánchez</p><a href="index.html#contact-section">Contacto</a></div></footer>
+<dialog id="gallery" aria-labelledby="gTitle">
+  <div class="dialogTop"><h3 id="gTitle"></h3><button id="close" class="icon" aria-label="Cerrar galería" autofocus>×</button></div>
+  <button class="shot" id="full" aria-label="Ampliar imagen"><img id="view" alt=""></button>
+  <div class="pager"><button id="prev">← Anterior</button><span id="count" aria-live="polite"></span><button id="next">Siguiente →</button></div>
+  <div class="caption" aria-live="polite"><h4 id="question"></h4>
+    <p><b>Qué muestra</b> · <span id="shows"></span></p>
+    <p><b>Para qué sirve</b> · <span id="use"></span></p>
+    <p><button id="zoom" class="zoom">Ampliar imagen</button></p>
+  </div>
+</dialog>
+<script src="tablero.js"></script>
+<script src="modelado.js"></script>
+</body></html>

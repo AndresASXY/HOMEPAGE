@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ventas y devoluciones | Excel · Andrés Acosta Sánchez</title>
+<meta name="description" content="Tablero de Excel para analizar las ventas y las devoluciones por mes y región.">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="modelado.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
+</head>
+<body class="case commercial">
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
+  <nav aria-label="Principal"><a href="index.html#portfolio">Portafolio</a><a href="index.html#contact-section">Contacto</a></nav>
+</div></header>
+<main>
+  <section class="cover">
+    <div class="wrap">
+      <div>
+        <p class="eyebrow">Tablero de Excel</p>
+        <h1>Ventas y devoluciones</h1>
+        <p class="cover-question">¿Cómo cambian las ventas y qué regiones concentran las devoluciones?</p>
+        <div class="actions">
+          <a class="button" href="#vistas">Explorar las vistas ↓</a>
+          <a class="link" href="#analisis">Niveles de análisis ↓</a>
+        </div>
+      </div>
+      <svg class="art" aria-hidden="true" viewBox="0 0 480 280" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M24 50H456" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="4 6"/><path d="M24 100H456" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="4 6"/><path d="M24 150H456" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="4 6"/><path d="M24 200H456" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="4 6"/><path d="M24 250H456" stroke="currentColor" stroke-opacity=".18" stroke-dasharray="4 6"/><rect x="34" y="177.0" width="49" height="73.0" rx="6" fill="currentColor" opacity="0.36"/><rect x="107" y="135.0" width="49" height="115.0" rx="6" fill="currentColor" opacity="0.48"/><rect x="180" y="114.0" width="49" height="136.0" rx="6" fill="currentColor" opacity="0.60"/><rect x="253" y="82.5" width="49" height="167.5" rx="6" fill="currentColor" opacity="0.72"/><rect x="326" y="65.0" width="49" height="185.0" rx="6" fill="currentColor" opacity="0.84"/><rect x="399" y="30.0" width="49" height="220.0" rx="6" fill="currentColor" opacity="0.96"/></svg>
+    </div>
+  </section>
+  <section class="wrap overview">
+    <div><h2>Mi trabajo</h2><p>Desarrollé un tablero interactivo en Excel para consultar las ventas y las devoluciones del canal mayorista. También consolidé la facturación mensual de las regiones del país para preparar los reportes de comisiones.</p></div>
+    <div><h2>Indicadores</h2><ul><li>Ventas mensuales</li><li>Importe devuelto por región</li><li>Devoluciones como porcentaje de las ventas</li></ul></div>
+  </section>
+  <section id="vistas" class="soft">
+    <div class="wrap">
+      <h2>Vistas del tablero</h2>
+      <article class="report" id="vista-1">
+        <button class="picture" aria-haspopup="dialog" aria-label="Ampliar ventas mensuales">
+          <img src="tableros/ventas.svg" width="1000" height="580" alt="Las ventas pasaron de $1,100,000 en mayo a $1,200,000 en junio. El aumento fue de $100,000, equivalente al 9.1 %.">
+          <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+        </button>
+        <div>
+          <p class="project-label">01 · Ventas mensuales</p>
+          <h3>¿Cómo cerró el mes frente al anterior?</h3>
+          <p class="shows">Las ventas pasaron de $1,100,000 en mayo a $1,200,000 en junio. El aumento fue de $100,000, equivalente al 9.1 %.</p>
+          <p class="use">En junio se registraron $36,000 en devoluciones. Comparar ese importe con las ventas del mes permite dimensionar su impacto.</p>
+        </div>
+      </article>
+      <article class="report" id="vista-2">
+        <button class="picture" aria-haspopup="dialog" aria-label="Ampliar devoluciones por región">
+          <img src="tableros/devoluciones.svg" width="1000" height="580" alt="En junio, Occidente registró $14,000 de los $36,000 devueltos a nivel nacional. Esa región concentró el 38.9 % del importe total.">
+          <span>Ampliar imagen <span aria-hidden="true">⤢</span></span>
+        </button>
+        <div>
+          <p class="project-label">02 · Devoluciones por región</p>
+          <h3>¿Qué región concentra más devoluciones?</h3>
+          <p class="shows">En junio, Occidente registró $14,000 de los $36,000 devueltos a nivel nacional. Esa región concentró el 38.9 % del importe total.</p>
+          <p class="use">Para comparar las regiones también reviso cuánto vendió cada una. Un importe alto puede deberse a un mayor volumen de ventas.</p>
+        </div>
+      </article>
+      <aside class="reading"><h3>Cómo interpreto los resultados</h3><p>El 38.9 % indica qué parte de las devoluciones del país corresponde a Occidente. El 4 % indica cuánto se devolvió respecto a las ventas de esa región. El primer dato ayuda a ubicar el mayor importe y el segundo permite comparar su impacto.</p></aside>
+    </div>
+  </section>
+  <section class="modelo wrap" id="analisis" aria-labelledby="modelTitle">
+    <h2 id="modelTitle">Niveles de análisis</h2>
+    <p class="intro-model">Reviso el cambio mensual de las ventas. Después comparo las devoluciones de cada región con el total devuelto en el país y con las ventas de la propia región.</p>
+    <div class="model-panel commercial" id="panel-ventas">
+      <div class="model-body">
+        <div class="sources" role="group" aria-label="Elegir un nivel de análisis">
+          <button type="button" class="model-node" aria-controls="ventas-dato-0" aria-pressed="true">Mes</button>
+<button type="button" class="model-node" aria-controls="ventas-dato-1" aria-pressed="false">Región</button>
+<button type="button" class="model-node" aria-controls="ventas-dato-2" aria-pressed="false">Devoluciones</button>
+<button type="button" class="model-node" aria-controls="ventas-dato-3" aria-pressed="false">Tasa de devolución</button>
+        </div>
+        <div class="model-copy" aria-live="polite" aria-atomic="true">
+          <div class="model-answer" id="ventas-dato-0">
+          <p class="model-type">Evolución de ventas</p>
+          <h3>¿Cuánto crecieron las ventas frente al mes anterior?</h3>
+          <p>Calculo la diferencia entre dos meses consecutivos y la divido entre las ventas del primer mes.</p>
+          <div class="sample"><small>Ejemplo</small><b>Mayo a junio · +9.1 %</b><span>Las ventas pasaron de $1,100,000 a $1,200,000. El aumento de $100,000 equivale al 9.1 % de las ventas de mayo.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="ventas-dato-1" hidden>
+          <p class="model-type">Participación en ventas</p>
+          <h3>¿Qué parte de las ventas nacionales aporta cada región?</h3>
+          <p>Comparo las ventas de la región con el total nacional del mismo mes. Esta proporción sirve como referencia para interpretar las devoluciones.</p>
+          <div class="sample"><small>Ejemplo</small><b>Occidente · 29.2 % de las ventas</b><span>En junio, Occidente vendió $350,000 de un total nacional de $1,200,000. Su participación en las devoluciones fue mayor que su participación en las ventas.</span></div>
+          
+        </div>
+<div class="model-answer" id="ventas-dato-2" hidden>
+          <p class="model-type">Participación nacional</p>
+          <h3>¿Dónde se concentra el importe devuelto?</h3>
+          <p>Comparo el importe devuelto por cada región con el total de devoluciones del país durante el mismo mes.</p>
+          <div class="sample"><small>Ejemplo</small><b>Occidente · 38.9 % de las devoluciones</b><span>De los $36,000 devueltos en junio, $14,000 corresponden a Occidente. Es la región con mayor importe devuelto en el ejemplo.</span></div>
+          <button type="button" data-vista="2" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+<div class="model-answer" id="ventas-dato-3" hidden>
+          <p class="model-type">Impacto sobre las ventas</p>
+          <h3>¿Cuánto se devuelve por cada $100 vendidos?</h3>
+          <p>Divido el importe devuelto entre las ventas de la misma región y periodo. Así puedo comparar el impacto en regiones de distinto tamaño.</p>
+          <div class="sample"><small>Ejemplo</small><b>Occidente · $4 de cada $100</b><span>Occidente registró $14,000 en devoluciones sobre $350,000 en ventas. La tasa regional fue del 4 %, un punto porcentual por encima de la nacional.</span></div>
+          <button type="button" data-vista="1" class="related" aria-haspopup="dialog">Ver gráfica relacionada <span aria-hidden="true">↗</span></button>
+        </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="wrap switch">
+    <a href="index.html#proyecto-ventas">← Volver al portafolio</a>
+    <a href="alta-direccion.html"><span>Siguiente tablero</span>Alta Dirección →</a>
+  </div>
+</main>
+<footer><div class="wrap bottom"><p>© <span id="year"></span> Andrés Acosta Sánchez</p><a href="index.html#contact-section">Contacto</a></div></footer>
+<dialog id="gallery" aria-labelledby="gTitle">
+  <div class="dialogTop"><h3 id="gTitle"></h3><button id="close" class="icon" aria-label="Cerrar galería" autofocus>×</button></div>
+  <button class="shot" id="full" aria-label="Ampliar imagen"><img id="view" alt=""></button>
+  <div class="pager"><button id="prev">← Anterior</button><span id="count" aria-live="polite"></span><button id="next">Siguiente →</button></div>
+  <div class="caption" aria-live="polite"><h4 id="question"></h4>
+    <p><b>Qué muestra</b> · <span id="shows"></span></p>
+    <p><b>Para qué sirve</b> · <span id="use"></span></p>
+    <p><button id="zoom" class="zoom">Ampliar imagen</button></p>
+  </div>
+</dialog>
+<script src="tablero.js"></script>
+<script src="modelado.js"></script>
+</body></html>

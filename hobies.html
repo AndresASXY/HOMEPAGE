@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Hobbies – MiMarca</title>
+  <title>Fuera del trabajo | Andrés Acosta Sánchez</title>
   <style>
     /* ===========================
        Variables y reseteo global
@@ -117,13 +117,18 @@
     #next-media { right: 16px; }
 
     /* =========================
-       04 · ESCRITURA (imagen)
+       04 · ESCRITURA
        ========================= */
-    /* hereda .hobby-media para centrar la imagen en desktop */
-    .hobby-section.no-reverse .hobby-media img.instagram {
-      max-width: 280px; width: 100%; height: auto;
-      object-fit: cover; border-radius: 16px;
+    
+    .escrito {
+      width:min(100%, 470px);padding:clamp(22px,3vw,36px);background:#fff;color:#192739;
+      border-radius:14px;text-align:left;box-shadow:0 12px 28px #06182b17
     }
+    .escrito blockquote {font:italic clamp(1rem,1.36vw,1.16rem)/1.6 Georgia,serif}
+    .escrito p {text-align:justify;text-align-last:start;hyphens:auto;-webkit-hyphens:auto}
+    .escrito p+p{margin-top:1em}
+    .escrito em {font-weight:700;color:#9a2531}
+    .escrito figcaption {margin-top:1.25rem;letter-spacing:.08em;font-size:.91rem;font-weight:700}
 
     /* =======
        FOOTER
@@ -168,22 +173,47 @@
       #prev-media { left: 16px; }
       #next-media { right: 16px; }
     }
+    header{color:#101f33;border-bottom:1px solid #dbe3ed;background:#fff;font-size:.95rem}
+    .logo{font-size:1.13rem;font-weight:700;letter-spacing:-.04em}
+    @media(max-width:600px){header{padding:1rem 4%;font-size:.85rem}.logo{font-size:1rem}nav ul{gap:12px}}
+    .hero-hobbies{padding:5rem 5%}.hero-hobbies h1{font-size:clamp(2rem,6vw,3rem)}
+    .hero-playas{height:auto;min-height:58vh;padding:4rem 0}.hero-playas h1{line-height:1.15;letter-spacing:-.035em}
+    #categories{max-width:1170px;margin:auto}#data-view iframe{height:auto;aspect-ratio:1.6}
+    @media(max-width:768px){.hobby-section,#categories,#data-view{padding:2rem 5%}#media-wrapper{max-width:88vw}.hobby-media{max-width:100%}}
+
+header{background:rgba(255,255,255,.98);transition:background .3s,box-shadow .3s,border-color .3s}
+header.scrolled{border-color:rgba(157,176,198,.32);box-shadow:0 3px 18px rgba(8,32,71,.07)}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  header.scrolled{background:rgba(249,252,255,.76);-webkit-backdrop-filter:saturate(165%) blur(19px);backdrop-filter:saturate(165%) blur(19px)}
+}
+header .brand,header .logo{color:#0b213e;display:inline-flex;gap:9px;align-items:center;font-weight:800;letter-spacing:.045em;font-size:1.08rem;text-decoration:none}
+header a svg{flex-shrink:0}
+@media(max-width:500px){header .brand,header .logo{font-size:.94rem;gap:6px}header a svg{width:28px;height:28px}}
+@media(max-width:365px){header .logo{font-size:.81rem}header .logo svg{width:22px}header nav ul{gap:8px}}
+.hobby-content p{text-align:justify;text-align-last:start;-webkit-hyphens:auto;hyphens:auto;overflow-wrap:break-word}
+    .hobby-content p+p{margin-top:.95em}
+    .hobby-content h2{line-height:1.18;text-wrap:balance}
+    .hobby-section:nth-child(even) h2{color:#174b79}
+    .hobby-number{pointer-events:none}
+    @media(min-width:769px){.hobby-section{padding-inline:max(5%,calc((100% - 1120px)/2))}}
+    @media(max-width:768px){.hobby-section .hobby-content{flex:0 1 auto;width:100%}.hobby-section h2{text-align:left;font-size:1.65rem}}
   </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0MCA0MCI+PHBhdGggZmlsbD0iIzE4NThjNyIgZD0iTTEgMzUgMTcgNXEzLTUgNiAwbDE2IDMwaC05TDIwIDE1IDEwIDM1WiIvPjxwYXRoIGZpbGw9IiMzMGJhZmEiIGQ9Im0xMyAzNSA3LTEzIDcgMTNaIi8+PC9zdmc+">
 </head>
 <body>
   <header>
-    <div class="logo">MiMarca</div>
+    <a class="logo" href="index.html"><svg width="34" height="34" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><path fill="#1858c7" d="M1 35 17 5q3-5 6 0l16 30h-9L20 15 10 35Z"/><path fill="#30bafa" d="m13 35 7-13 7 13Z"/></svg>ANDRESAS</a>
     <nav>
       <ul>
         <li><a href="index.html#portfolio">Portafolio</a></li>
-        <li><a href="index.html#contact">Contacto</a></li>
+        <li><a href="index.html#contact-section">Contacto</a></li>
       </ul>
     </nav>
   </header>
 
   <section id="hobbies-hero" class="hero-hobbies">
-    <h1>Mis Hobbies</h1>
-    <p>Un vistazo rápido a las actividades y pasiones que cultivo fuera del trabajo.</p>
+    <h1>Fuera del trabajo</h1>
+    <p>Lo que disfruto aprender y hacer en mi tiempo libre.</p>
   </section>
 
   <!-- 01 · Inglés -->
@@ -191,16 +221,17 @@
     <span class="hobby-number">01</span>
     <div class="hobby-content">
       <h2>Inglés</h2>
-      <p>Determinación por la mejora: De manera constante y como una prioridad, me estoy formando en esta lengua de forma virtual, con ayuda de la inteligencia artificial y de manera autodidacta en mis tiempos libres fuera del trabajo. Mi objetivo con esto es la superación personal.</p>
+      <p>Mi nivel de inglés es B1. Practico en línea y uso herramientas de IA para seguir aprendiendo por mi cuenta.</p>
     </div>
   </section>
 
-  <!-- 02 · Softwares -->
+  <!-- 02 · Aprendizaje -->
   <section class="hobby-section">
     <span class="hobby-number">02</span>
     <div class="hobby-content">
-      <h2>Sofwares</h2>
-      <p>Apasionado por las herramientas digitales: Manejo Excel a nivel avanzado, Power BI y Tableau a nivel intermedio, SQL básico, Python en nivel inicial, así como el uso de algunos ERPs. Disfruto mejorar día a día en cada una de estas herramientas.</p>
+      <h2>Lo que aprendo en la maestría</h2>
+      <p>En mi tiempo libre practico con las herramientas que voy conociendo en la maestría. Me gusta tomar una idea de clase y probarla con datos de algo que me interesa.</p>
+      <p>Por ejemplo, en mi proyecto sobre playas mexicanas uso Python para reunir información y Power BI para comparar la calidad del agua y la experiencia de los visitantes.</p>
     </div>
   </section>
 
@@ -209,13 +240,13 @@
     <span class="hobby-number">03</span>
     <div class="hobby-content">
       <h2>Fotografía</h2>
-      <p>Explorador visual: Tomar fotografías a pie en paisajes naturales me hace sentir libre y saludable. Afortunadamente, no fumo ni tomo, lo cual me permite realizar esta actividad de la mejor manera posible.</p>
+      <p>Me gusta caminar por paisajes naturales y detenerme a fotografiar lo que encuentro en el camino.</p>
     </div>
     <div class="hobby-media">
       <div id="media-wrapper">
-        <button id="prev-media" class="arrow-btn">&#10094;</button>
+        <button aria-label="Anterior" id="prev-media" class="arrow-btn">&#10094;</button>
         <div id="media-container"></div>
-        <button id="next-media" class="arrow-btn">&#10095;</button>
+        <button aria-label="Siguiente" id="next-media" class="arrow-btn">&#10095;</button>
       </div>
     </div>
   </section>
@@ -224,16 +255,22 @@
   <section class="hobby-section no-reverse">
     <span class="hobby-number">04</span>
     <div class="hobby-media">
-      <img class="instagram" src="imagenes/148244.JPG" alt="Escritura Instagram" />
+      <figure class="escrito">
+        <blockquote>
+          <p>Al ver la <em>obscuridad negra</em>, la desconocemos porque no vemos lo que acostumbramos ver e imaginamos cosas que regularmente nos hacen temer.</p>
+          <p>Pero no somos conscientes de que está con nosotros para hacernos descansar. Nos arrulla los ojos para poder dormir tranquilos y luego, tal vez, despertar.</p>
+        </blockquote>
+        <figcaption>AAS.</figcaption>
+      </figure>
     </div>
     <div class="hobby-content">
       <h2>Escritura</h2>
-      <p>Creatividad en palabras: Escribir ocasionalmente me ayuda a conectar ideas con claridad y estilo.</p>
+      <p>Escribo de vez en cuando para ordenar mis ideas y encontrar una forma más clara de expresarlas.</p>
     </div>
   </section>
 
   <footer>
-    <p>© 2025 MiMarca. <a href="index.html">Volver al inicio</a></p>
+    <p>© <span id="year"></span> Andrés Acosta Sánchez. <a href="index.html">Volver al inicio</a></p>
   </footer>
 
   <script>
@@ -266,5 +303,13 @@
     });
     showMedia();
   </script>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<script>
+const topBar=document.querySelector('header');
+function glassOnScroll(){topBar.classList.toggle('scrolled',window.scrollY>8)}
+window.addEventListener('scroll',glassOnScroll,{passive:true});
+window.addEventListener('pageshow',glassOnScroll);
+glassOnScroll();
+</script>
 </body>
 </html>
